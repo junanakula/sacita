@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#155e46"><meta name="description" content="Portal informasi SACITA, program karya UPT SMP Negeri 4 Pringsewu.">
+<title>SACITA | UPT SMP Negeri 4 Pringsewu</title>
+<link rel="stylesheet" href="./assets/portal.css"><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png">
+</head>
+<body>
+<a class="skip" href="#main">Lewati navigasi</a>
+<header class="header"><div class="navwrap">
+<a class="brand" href="#beranda"><span class="logo" data-logo>S</span><span><strong>SACITA<span class="dot">.</span></strong><small>UPT SMP Negeri 4 Pringsewu</small></span></a>
+<button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu <span aria-hidden="true">☰</span></button>
+<nav id="nav" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a href="#profil">Profil</a><a href="#proses">Proses</a><a href="#galeri">Galeri</a></nav>
+<a class="button small secondary" data-app="admin" aria-disabled="true">Akses pengelola <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main" class="container">
+<section class="hero" id="beranda">
+<div class="hero-copy"><p class="eyebrow">PROGRAM SEKOLAH</p><h1>Belajar melalui karya.<br><em>Berkembang bersama.</em></h1><p>Kenali SACITA, program karya UPT SMP Negeri 4 Pringsewu, dari persiapan hingga dokumentasi kegiatan.</p><div class="hero-actions"><a class="button primary" href="#profil">Kenali SACITA <span aria-hidden="true">↓</span></a><a class="button secondary" data-app="public" aria-disabled="true">Buka aplikasi SACITA <span aria-hidden="true">↗</span></a></div></div>
+<div class="hero-visual">
+<div class="visual-top"><span class="logo big" data-logo>S</span><span>UPT SMP Negeri 4<br>Pringsewu</span></div>
+<div class="visual-content"><strong>Karya.<br>Kolaborasi.<br>Inovasi.</strong><span>Ruang untuk belajar melalui proses nyata.</span></div>
+<div class="ribbon" aria-hidden="true"></div>
+</div></section>
+<div class="statusbar" id="connection"><div><span class="status-dot" id="status-dot"></span><span id="status" role="status">Portal informasi sekolah</span></div><button type="button" id="refresh" class="textbutton" hidden>Perbarui informasi</button></div>
+<section class="section" id="profil"><div class="section-heading"><div><p class="eyebrow">TENTANG PROGRAM</p><h2>Mengenal SACITA</h2></div></div><article id="profile-content" class="profile"><div class="profile-mark" aria-hidden="true">S<span>.</span></div><div><h3>UPT SMP Negeri 4 Pringsewu</h3><p>SACITA menjadi ruang untuk menampilkan karya dan mendokumentasikan proses kegiatan sekolah. Informasi resmi dapat diperbarui melalui aplikasi pengelola.</p></div></article></section>
+<section class="section" id="proses"><div class="section-heading"><div><p class="eyebrow">PROSES KEGIATAN</p><h2>Dari persiapan hingga hasil</h2></div></div><div id="process-list" class="process-grid">
+<article><span class="step-indicator">01</span><h3>Persiapan bahan</h3><p>Bahan disiapkan dan diperiksa bersama guru pembina.</p></article>
+<article><span class="step-indicator">02</span><h3>Pengolahan</h3><p>Bahan diolah menjadi produk unggulan sekolah.</p></article>
+<article><span class="step-indicator">03</span><h3>Pengemasan</h3><p>Produk dikemas dan diberi label SACITA.</p></article>
+</div></section>
+<section class="section" id="galeri"><div class="section-heading"><div><p class="eyebrow">DOKUMENTASI SEKOLAH</p><h2>Galeri kegiatan</h2></div></div><div id="gallery" class="gallery-grid"><div class="empty"><strong>Dokumentasi kegiatan</strong><p>Foto resmi akan muncul setelah konten publik tersedia.</p></div></div></section>
+</main>
+<footer><div class="footer-inner"><div><strong>SACITA.</strong><p>UPT SMP Negeri 4 Pringsewu</p></div><div class="footer-links"><a href="#beranda">Kembali ke atas ↑</a><a data-app="admin" aria-disabled="true">Akses pengelola ↗</a><button class="textbutton" id="install" type="button" hidden>Pasang portal di HP</button></div></div></footer>
+<dialog id="photo-dialog"><button type="button" id="close-photo" class="close" aria-label="Tutup foto">×</button><img alt="" id="photo-large"><p id="photo-caption"></p></dialog>
+<script src="./config.js" defer></script><script src="./assets/portal.js" defer></script>
+</body></html>
